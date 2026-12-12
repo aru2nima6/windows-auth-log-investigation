@@ -51,7 +51,7 @@ before either giving up or succeeding.
 Filtered the Security log by Event ID 4625 to isolate the failed 
 authentication attempts.
 
-![Failed logons](screenshots/01_failed_logons_4625.png)
+![Failed logons](screenshots/Unsuccessful_logon_4625.jpg)
 
 **Key field observed — Logon Type: 2 (Interactive)**
 
