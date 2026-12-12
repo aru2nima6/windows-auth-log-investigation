@@ -62,7 +62,7 @@ network connection. This immediately distinguishes it from a remote
 attack attempt (which would typically show Logon Type 3 — Network, 
 or Type 10 — RemoteInteractive/RDP).
 
-![Event details showing Logon Type](screenshots/04_event_details_logon_type.png)
+![Event details showing Logon Type](screenshots/Event_details_logon_type.jpg)
 
 ### Successful Logon Event (Event ID 4624)
 
