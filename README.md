@@ -69,7 +69,7 @@ or Type 10 — RemoteInteractive/RDP).
 Filtered for Event ID 4624 and located the successful logon that 
 followed the failed attempts, confirming the timeline.
 
-![Successful logon](screenshots/successful_logon_4624.png)
+![Successful logon](screenshots/successful_logon_4624.jpg)
 
 ### Timeline Reconstruction
 
