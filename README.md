@@ -69,7 +69,7 @@ or Type 10 — RemoteInteractive/RDP).
 Filtered for Event ID 4624 and located the successful logon that 
 followed the failed attempts, confirming the timeline.
 
-![Successful logon](screenshots/02_successful_logon_4624.png)
+![Successful logon](screenshots/successful_logon_4624.png)
 
 ### Timeline Reconstruction
 
@@ -105,7 +105,7 @@ Full script available in [`/scripts/detect_bruteforce.ps1`](scripts/detect_brute
 
 ### Script Output
 
-![Detection script output](screenshots/03_detection_script_output.png)
+![Detection script output](screenshots/detection_script_output.jpg)
 
 The script successfully identified the account with 4 failed logon 
 attempts, demonstrating the basic logic behind real brute-force 
